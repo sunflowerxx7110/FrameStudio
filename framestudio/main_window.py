@@ -1,4 +1,3 @@
-\
 from __future__ import annotations
 
 from pathlib import Path
@@ -67,7 +66,7 @@ class MainWindow(QMainWindow):
         self.scale_label = QLabel("1.00")
         self.slot_label = QLabel("尚未偵測")
         self.help_label = QLabel(
-            "操作：左鍵拖動影片；滑鼠滾輪縮放。\\n"
+            "操作：左鍵拖動影片；滑鼠滾輪縮放。\n"
             "PNG 透明區只負責建立初始影片區域，之後可人工微調。"
         )
         self.help_label.setWordWrap(True)
@@ -133,7 +132,7 @@ class MainWindow(QMainWindow):
                 self,
                 "尺寸不一致",
                 f"包框尺寸為 {source_width}×{source_height}，"
-                f"目前畫布為 {width}×{height}。\\n"
+                f"目前畫布為 {width}×{height}。\n"
                 "是否仍強制縮放到目前畫布？",
             )
             if answer != QMessageBox.Yes:
@@ -152,7 +151,7 @@ class MainWindow(QMainWindow):
             answer = QMessageBox.question(
                 self,
                 "未檢測到透明區域",
-                "未檢測到透明影片區域。\\n"
+                "未檢測到透明影片區域。\n"
                 "是否自動建立中央影片區？",
             )
             if answer != QMessageBox.Yes:
@@ -230,7 +229,7 @@ class MainWindow(QMainWindow):
         QMessageBox.information(
             self,
             "保存完成",
-            f"模板已保存：\\n{config_path}",
+            f"模板已保存：\n{config_path}",
         )
 
     def _update_transform_labels(self, x: float, y: float, scale: float) -> None:
@@ -266,3 +265,4 @@ class MainWindow(QMainWindow):
             }
             """
         )
+

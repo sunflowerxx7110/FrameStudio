@@ -1,4 +1,3 @@
-\
 from __future__ import annotations
 
 from pathlib import Path
@@ -169,3 +168,4 @@ class PreviewCanvas(QGraphicsView):
             float(self.video_item.y()),
             float(self.video_scale),
         )
+

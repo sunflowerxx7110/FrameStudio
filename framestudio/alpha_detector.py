@@ -1,4 +1,3 @@
-\
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -66,3 +65,4 @@ def default_center_rect(canvas_width: int, canvas_height: int) -> Rect:
         width=width,
         height=height,
     )
+

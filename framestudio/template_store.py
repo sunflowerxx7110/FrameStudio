@@ -1,4 +1,3 @@
-\
 from __future__ import annotations
 
 import json
@@ -44,7 +43,7 @@ class TemplateData:
 def safe_name(value: str) -> str:
     value = value.strip()
     value = re.sub(r'[<>:"/\\\\|?*]+', "_", value)
-    value = re.sub(r"\\s+", "_", value)
+    value = re.sub(r"\s+", "_", value)
     return value or "template"
 
 
@@ -65,3 +64,4 @@ def save_template(
         encoding="utf-8",
     )
     return config_path
+
